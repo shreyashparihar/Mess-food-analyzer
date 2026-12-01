@@ -1,0 +1,26 @@
+
+# Virtual environments
+venv/
+env/
+envrmnt/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.*
+
+# Generated data
+data/
+models/
+
+# Temporary files
+*.log
+.DS_Store
+
+*.pptx
